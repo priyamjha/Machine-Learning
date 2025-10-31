@@ -1,0 +1,60 @@
+Model Evaluation & Metrics (Accuracy, Precision, Recall, F1, MAE, MSE, RMSE)
+
+Model evaluation metrics are used to measure how well a machine learning model performs.
+They are mainly divided into two categories:
+
+Classification Metrics (for categorical outputs)
+
+Regression Metrics (for continuous outputs)
+
+TP: True Positives
+TN: True Negatives
+FP: False Positives
+FN: False Negatives
+
+1. Classification Metrics
+Used when the target variable is categorical (e.g., Yes/No, Spam/Not Spam, 0/1).
+
+Accuracy
+Measures the percentage of correctly predicted instances.
+Accuracy = correct_prediction / total_prediction
+Accuracy = TP+TN / TP+TN+FP+FN​
+
+Precision
+Shows how many of the predicted positives are actually positive.
+Precision = TP / FP+TP​
+
+Recall
+Shows how many of the actual positives were correctly predicted.
+Recall = TP / FN+TP​
+
+F1 Score
+The harmonic mean of Precision and Recall — balances both metrics.
+F1 Score = 2 * Precision * Recall / Precision + Recall​
+
+2. Confusion Matrix
+A summary table used to visualize the performance of a classification model.
+	            |   Predicted Positive	| Predicted Negative
+Actual Positive |	True Positive (TP)	| False Negative (FN)
+Actual Negative |	False Positive (FP)	| True Negative (TN)
+
+3. Regression Metrics
+Used when the output is a continuous value, like predicting price, temperature, or sales amount.
+
+MAE (Mean Absolute Error) :
+Find the difference between actual and predicted values.
+Convert all differences to positive (absolute).
+Add them up and divide by total predictions.
+Shows the average size of error in predictions.
+
+MSE (Mean Squared Error) :
+Find the difference between actual and predicted values.
+Square each difference to give more weight to large errors.
+Add all squared values and divide by total predictions.
+Highlights when the model makes big mistakes.
+
+RMSE (Root Mean Squared Error) :
+Start same as MSE (average of squared errors).
+Take the square root of that average.
+Result is in the same unit as target value.
+Shows how far predictions are from actual values on average.

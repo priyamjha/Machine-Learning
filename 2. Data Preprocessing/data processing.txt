@@ -1,0 +1,26 @@
+---------------Encode categorical values----------
+
+Car Brand = BMW, Audi, Toyota
+Fuel Type = Petrol, Diesel, CNG
+
+Convert in Number because ML doesnot work in text.
+
+Label encoding : means to convert category into unique number, ex., gender's Male:1, Female:2
+
+one hot encoding : convert category into multiple columns and each will be representive one possible value
+
+--------------Feature Scaling----------------
+Feature scaling means adjusting the range of data values so that all features are on a similar scale — this helps models learn better.
+Tools:
+1. Standard Scaler
+It changes the data so that it has mean = 0 and standard deviation = 1.
+Formula - z = x - u / standard deviation (x:actual value, u:mean)
+2. Min max Scaler
+It scales all values between 0 and 1.
+Formula - scaled = X - Xmin / Xmax - Xmin
+3. Spiting data
+It means dividing data into training and testing parts.
+Example:
+80% → Training
+20% → Testing
+This helps check how well the model performs on unseen data.

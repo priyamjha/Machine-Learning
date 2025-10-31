@@ -1,0 +1,66 @@
+60, 70, 80, 85, 90, 100
+7 students
+
+overall average?
+middle student?
+score appeared?
+
+mean = (X1 + X2 + ....Xn)/n
+median = middle valye (if odd count), even middle 2 average
+mode = most repeated value
+
+-------------
+
+q1. score = 10,20,30
+add = 10+20+30 = 60
+count = 3
+mean = 60/3 = 20
+
+median = 20
+
+mode = all values unique, no mode
+
+q2. 50,70,70,90,45,76,99,88
+add = 50,70,70,90,45,76,99,88 = 588
+count = 8
+mean = 588/8 = 73.5
+
+Median = Arrange the numbers in ascending order:
+45, 50, 70, 70, 76, 88, 90, 99
+(70 + 76) / 2 = 73
+
+mode = 70
+
+------------
+
+percentage
+60 runs in 100 balls
+60:100 ratio
+60% strike rate
+
+
+Accuracy = (Corrected predictions/Total predictions) * 100
+Precision = (True Positives/Total predictive Positives)
+Recall = (True Positives/Total actual Positives)
+
+percentage - Out of 100 - how much happened
+ratio - comparision
+a:b a/b
+
+percentage = (part/whole) * 100
+ratio = part/whole
+
+Ex. Total Emails = 100
+correct predict = 90
+wrong predict = 10
+
+Accuracy = (90/100) * 100 = 90%
+
+5 on not spam email in 10
+Precision = 5/10 = 0.5 = 50%
+
+----------------
+
+Vector
+height = 170cm, Weight = 65kg
+[170, 65]

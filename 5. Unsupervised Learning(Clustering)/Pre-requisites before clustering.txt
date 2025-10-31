@@ -1,0 +1,26 @@
+Clustring - a ML method to find patterns in data and create group of similar habbits.
+Clustring didn't predict values it just group similar data points.
+
+Mean & Centroid :
+Mean provide average value of spending
+Centroid provide average value based on spending and age.
+
+Distance (Euclidean) : 
+distance = √ ((x2 - x1)^2 + (y2 - y1)^2)
+x1, y1 = Age & spending o customer A
+x2, y2 = Age & spending o customer B
+
+Variance & Spread :
+Variance tells how different each customer is from the average.
+    High Variance: The data points are very spread out — large differences between values.
+    Low Variance: The data points are close together — most values are similar.
+PCA (Principal Component Analysis):
+    PCA is used to reduce the number of features while keeping the most important information (high variance).
+    It finds new features (called principal components) that capture the maximum variance in the data.
+Spread shows how far customers’ spending amounts are from each other.
+Formula:
+[A:100, B:120, C:130, D:150, E:100]
+Variance = (x1 - x̄)^2 + (x2 - x̄)^2 + ..... + (xn - x̄)^2 / n
+    xi = each value
+    x̄ = mean
+    n = number of values

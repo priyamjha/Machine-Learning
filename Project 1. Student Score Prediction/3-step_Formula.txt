@@ -1,0 +1,10 @@
+3-Step Formula
+
+1. Is X and y is numeric?
+    is yes, then draw scatter plot to find relationship
+
+2. Is one column a category?
+    if yes, then draw Bar plot/Count plot
+
+3. do you want to see a distribution shape?
+    if yes, create Histogram/ KDE plot/ Box plot

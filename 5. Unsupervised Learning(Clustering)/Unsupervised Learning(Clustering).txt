@@ -1,0 +1,28 @@
+K-Means Clustring :
+It’s a method to group similar data points together into K groups (clusters).
+The computer picks some random points (centroids), groups nearby data, then keeps moving the centroids until groups become stable.
+5 steps - 
+    1. Tell the machine how many groups you want (example: K = 3).
+    2. Drop 3 random points — these act as group leaders (centroids).
+    3. Each data point joins the nearest group leader automatically.
+    4. The group leader moves to the center of its group.
+    5. Repeat until stable
+
+Elbow Method :
+Used to find the best number of clusters (K).
+We draw a graph of how far points are from their centers.
+The place where the line starts to bend (like an elbow) shows the best K value.
+
+PCA (Principal Component Analysis) :
+Used to reduce features but keep the main information.
+It creates new features that show maximum differences (variance) in the data.
+
+Dimensionality Reduction :
+Means reducing the number of columns/features in your data.
+Helps make the model faster, cleaner, and easier to understand.
+PCA is one of the most common ways to do this.
+
+Cluster Visualization : 
+It helps us see the clusters on a graph.
+Usually shown with dots of different colors for each group.
+Makes it easy to understand how data points are grouped.
